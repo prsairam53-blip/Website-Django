@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #87ceeb, #f0f8ff);
+  background-size: 400% 400%;
+  animation: skyAnimation 20s ease infinite;
+}
+
+/* Animation keyframes */
+@keyframes skyAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

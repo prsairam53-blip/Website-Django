@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Art as Expression</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="bg-dark text-white text-center py-3">
+    <h1>Art as Expression</h1>
+    <p class="lead">Exploring how emotions are embodied in art</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Philosophy of Art</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="{% url 'home'%}">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Articles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="{{post.img_url}}" class="img-fluid rounded" alt="Art image">
+      </div>
+      <div class="col-md-6">
+        <h2>Expressiveness in LifeStyle-{{post.title}}</h2>
+        <p class="lead text-center">Travel is the movement of people between distant geographical locations, which can be achieved through various means such as foot, bicycle, automobile, train, boat, bus, airplane, or ship. It can serve multiple purposes, including leisure, tourism, business, and adventure. Travelers may explore new cultures, improve their work skills, or simply enjoy the journey itself. The act of traveling enriches life by providing opportunities for personal growth, cultural exchange, and the creation of lasting memories</p>
+      </div>
+    </div>
+
+    <div class="card my-5">
+      <div class="card-body">
+        <h5 class="card-title">Generic Info</h5>
+        <p class="card-text">
+          Art as expression emphasizes that emotions are manifested in the structure and movement of
+          the work. For example, sadness may be embodied in slow tempo, hushed dynamics, and downward
+          melodic lines.<i class="text-warning">{{post.content}}</i>
+        </p>
+        <a href="#" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+  </main>
+
+  <section class="container my-4">
+    <form class="d-flex">
+      <input class="form-control me-2" type="search" placeholder="Search artworks or concepts" aria-label="Search">
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+  </section>
+
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <footer class="bg-dark text-white mt-5 pt-4">
+    <div class="container">
+      <!-- Tabs -->
+      <ul class="nav nav-tabs" id="footerTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="subscribe-tab" data-bs-toggle="tab" data-bs-target="#subscribe" type="button" role="tab">Subscribe</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="links-tab" data-bs-toggle="tab" data-bs-target="#links" type="button" role="tab">Links</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="social-tab" data-bs-toggle="tab" data-bs-target="#social" type="button" role="tab">Social</button>
+        </li>
+      </ul>
+      <div class="tab-content py-4" id="footerTabsContent">
+        <!-- Subscribe tab -->
+        <div class="tab-pane fade show active" id="subscribe" role="tabpanel">
+          <h5>Stay ahead of the curve</h5>
+          <p>Get tips on image optimization, performance best practices, and new feature announcements:</p>
+          <form class="d-flex">
+            <input type="email" class="form-control me-2" placeholder="email@example.com" required>
+            <button class="btn btn-success" type="submit">Subscribe</button>
+          </form>
+        </div>
+
+        <!-- Links tab -->
+        <div class="tab-pane fade" id="links" role="tabpanel">
+          <div class="row">
+            <div class="col-md-6">
+              <ul class="list-unstyled">
+                <li><a href="#" class="text-white text-decoration-none">Service Status</a></li>
+                <li><a href="#" class="text-white text-decoration-none">Policies</a></li>
+                <li><a href="#" class="text-white text-decoration-none">PageWeight</a></li>
+              </ul>
+            </div>
+        <div class="col-md-6">
+              <ul class="list-unstyled">
+                <li><a href="#" class="text-white text-decoration-none">Imgix FAQ</a></li>
+                <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="social" role="tabpanel">
+          <div class="d-flex gap-3">
+            <a href="#" class="text-white"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            <a href="#" class="text-white"><i class="bi bi-instagram"></i> Instagram</a>
+            <a href="#" class="text-white"><i class="bi bi-facebook"></i> Facebook</a>
+            <a href="#" class="text-white"><i class="bi bi-cloud"></i> Bluesky</a>
+            <a href="#" class="text-white"><i class="bi bi-twitter-x"></i> X (Twitter)</a>
+          </div>
+        </div>
+      </div>
+        <div class="text-center border-top border-secondary pt-3 mt-3">
+        <p class="mb-0">© 2025 Imgix — optimized with Imgix, your image partner.All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
